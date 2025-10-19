@@ -1,0 +1,183 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
+xcuserdata/
+
+## compatibility with Xcode 8 and earlier (ignoring not required starting Xcode 9)
+*.xcscmblueprint
+*.xccheckout
+
+## compatibility with Xcode 3 and earlier (ignoring not required starting Xcode 4)
+build/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+## Gcc Patch
+/*.gcno
+
+## Build products
+*.app
+*.ipa
+*.ipa
+*.xcarchive
+*.xcframework
+
+## Swift Package Manager
+*.xcodeproj
+*.xcworkspace
+*.build/
+Package.pins
+Package.resolved
+*.swiftpm
+.swiftpm/xcode/package.xcworkspace
+.swiftpm/xcode/xcuserdata/
+
+## CocoaPods
+Pods/
+*.gem
+*.gemspec
+
+## Carthage
+Carthage/Build
+
+## fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/signing
+
+## Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+## Backup files
+*.bak
+*.backup
+*.bkup
+
+## Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+## Optional npm cache directory
+.npm
+
+## Optional eslint cache
+.eslintcache
+
+## Optional REPL history
+.node_repl_history
+
+## Output of 'npm pack'
+*.tgz
+
+## Yarn Integrity file
+.yarn-integrity
+
+## dotenv environment variables file
+.env
+.env.test
+
+## parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+## next.js build output target
+.next
+
+## nuxt.js build output directory
+.nuxt
+
+## vuepress build output
+.vuepress/dist
+
+## Serverless directories
+.serverless/
+
+## FuseBox cache
+.fusebox/
+
+## DynamoDB Local files
+.dynamodb/
+
+## TernJS port file
+.tern-port
+
+## Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+## IDE - VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+## Temporary Folders
+tmp/
+temp/
+
+## Editor directories and files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Project specific
+TerminalPrototypeApp/bkup.swift.bkup
